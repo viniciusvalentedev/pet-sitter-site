@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ana Júlia · Pet Sitter em Salto, SP</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ana Júlia · Pet Sitter em Salto, SP">
+<meta property="og:description" content="Passeios e visitas com muito carinho para cães, gatos e outros pets. Agende pelo site.">
+<meta property="og:image" content="thumb.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="thumb.png">
+<meta name="description" content="Passeios e visitas com muito carinho para cães, gatos e outros pets em Salto, SP. Ana Júlia tem mais de 400 horas em hospital veterinário e começa Medicina Veterinária em 2027.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Caveat+Brush&family=Kaushan+Script&display=swap" rel="stylesheet">
+<style>
+:root{ /* layout: faixas coloridas alternadas, pets recortados espiando nas bordas, selos perfurados */
+ --lilac:#B38CE3; --plum:#8A1B6E; --ink:#2F1530; --cream:#FCF6C9; --sky:#B6CEFF; --lime:#DDF6B2; --paper:#FFFDF6; --butter:#FFEF9A; --cocoa:#5A2F1F;
+ --display:'Bricolage Grotesque','Trebuchet MS',system-ui,sans-serif; --script:'Kaushan Script','Brush Script MT',cursive; --hand:'Caveat Brush','Comic Sans MS',cursive;
+ --pad:clamp(16px,4vw,40px); color-scheme:light}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 17px/1.55 var(--display);-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+.wrap{max-width:1180px;margin:0 auto;padding-inline:var(--pad);position:relative;z-index:1}
+:focus-visible{outline:3px solid var(--plum);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="paw" viewBox="0 0 32 32"><g fill="currentColor"><ellipse cx="7" cy="13" rx="3.2" ry="4.2" transform="rotate(-20 7 13)"/><ellipse cx="13" cy="7.5" rx="3.2" ry="4.4" transform="rotate(-6 13 7.5)"/><ellipse cx="20" cy="7.5" rx="3.2" ry="4.4" transform="rotate(6 20 7.5)"/><ellipse cx="26" cy="13" rx="3.2" ry="4.2" transform="rotate(20 26 13)"/><path d="M16 14c-4.5 0-9 5-9 9 0 3 2.5 4.5 5 4.5 1.6 0 2.6-.7 4-.7s2.4.7 4 .7c2.5 0 5-1.5 5-4.5 0-4-4.5-9-9-9z"/></g></symbol></svg>
+
+<header class="top">
+<style>
+.top{position:sticky;top:0;z-index:50;background:var(--lilac);border-bottom:2px solid rgba(47,21,48,.15)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:10px}
+.logo{white-space:nowrap;display:flex;align-items:baseline;gap:10px;text-decoration:none;color:var(--ink)}
+.logo b{font:400 30px/1 var(--script);color:var(--cream);text-shadow:2px 2px 0 var(--plum)}
+.logo small{font-weight:700;font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+.top nav{display:flex;gap:22px}
+.top nav a{color:var(--ink);font-weight:600;text-decoration:none}
+.top nav a:hover{text-decoration:underline;text-decoration-thickness:2px}
+@media(max-width:780px){.top nav{display:none}}
+@media(max-width:480px){.logo small{display:none}.top .btn{white-space:nowrap}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;padding:.8em 1.4em;border-radius:999px;font:700 17px/1.2 var(--display);text-decoration:none;border:2.5px solid var(--plum);cursor:pointer;transition:transform .15s}
+.btn:hover{transform:translateY(-2px) rotate(-1deg)}
+.btn-plum{background:var(--plum);color:var(--cream)}
+.btn-cream{background:var(--cream);color:var(--plum)}
+.btn-sm{padding:.55em 1.1em;font-size:15px}
+.script{font-family:var(--script);font-weight:400;letter-spacing:0}
+.paw{width:1em;height:1em;flex:none}
+.stamp{--r:4px;--g:14px;--m:radial-gradient(circle var(--r) at calc(var(--g)/2) 0,#0000 96%,#000) top/var(--g) 100% repeat-x,radial-gradient(circle var(--r) at calc(var(--g)/2) 100%,#0000 96%,#000) bottom/var(--g) 100% repeat-x,radial-gradient(circle var(--r) at 0 calc(var(--g)/2),#0000 96%,#000) left/100% var(--g) repeat-y,radial-gradient(circle var(--r) at 100% calc(var(--g)/2),#0000 96%,#000) right/100% var(--g) repeat-y;
+ background:var(--paper);color:var(--ink);padding:.7em 1.1em;-webkit-mask:var(--m);mask:var(--m);-webkit-mask-composite:source-in;mask-composite:intersect}
+.paper{position:relative}
+.paper::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;opacity:.14;mix-blend-mode:multiply;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+</style>
+<div class="wrap">
+ <a class="logo" href="#topo" aria-label="Ana Júlia, pet sitter"><b>Ana Júlia</b><small>pet sitter</small></a>
+ <nav aria-label="Seções"><a href="#servicos">Serviços</a><a href="#cuidados">Cuidados</a><a href="#valores">Valores</a><a href="#sobre">Sobre mim</a></nav>
+ <a class="btn btn-cream btn-sm" href="#agendar">Quero agendar</a>
+</div>
+</header>
+
+<main id="topo">
+<section class="hero paper">
+<style>
+.hero{background:var(--lilac);padding:clamp(28px,5vw,64px) 0 0;overflow:clip}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:20px;align-items:end}
+.hero-txt{padding-bottom:clamp(24px,5vw,64px)}
+.hero .tag{display:inline-block;font-weight:700;font-size:14px;transform:rotate(-2deg);margin-bottom:18px}
+.hero h1{margin:0;font-weight:800;font-size:clamp(88px,13.5vw,176px);line-height:.8;letter-spacing:-.045em;color:var(--butter);background:linear-gradient(175deg,#FFF6B8 10%,#FBE2F4 75%,#F1CDF8);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 5px 0 rgba(110,30,110,.35));padding-bottom:.06em}
+.hero .by{margin:.1em 0 0;font:400 clamp(40px,6.2vw,72px)/1.1 var(--script);color:var(--plum);transform:rotate(-3deg);transform-origin:left}
+.hero .by small{font:400 .5em var(--hand);color:var(--ink);margin-right:.3em}
+.hero .lead{max-width:34em;font-size:clamp(17px,1.6vw,20px);margin:20px 0 26px;font-weight:500}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.stage{position:relative;width:100%;max-width:560px;margin-inline:auto;aspect-ratio:1/.95}
+.stage .disc{position:absolute;left:8%;bottom:0;width:88%;aspect-ratio:1;border-radius:50%;background:var(--cream)}
+.stage .casal{position:absolute;left:12%;bottom:0;width:84%;animation:rise .9s cubic-bezier(.2,1.3,.4,1) both}
+.stage .dach{position:absolute;left:-5%;bottom:0;width:30%;transform:rotate(-5deg);animation:rise 1.1s .15s cubic-bezier(.2,1.3,.4,1) both}
+.stage .stamp{position:absolute;font-weight:800;font-size:15px;animation:bob 4s ease-in-out infinite}
+.stage .s1{left:0;top:8%;transform:rotate(-6deg)}
+.stage .s2{right:-1%;top:22%;transform:rotate(5deg);animation-delay:-1.3s;background:var(--lime)}
+.stage .s3{right:2%;bottom:4%;transform:rotate(-3deg);animation-delay:-2.4s;background:var(--sky);font-size:14px}
+@keyframes rise{from{transform:translateY(40px)}}
+@keyframes bob{50%{translate:0 -6px}}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.hero-txt{padding-bottom:8px}.stage{max-width:440px}}
+</style>
+<div class="wrap">
+ <div class="hero-txt">
+  <p class="tag stamp">Salto, SP · Condomínio Mont Serrat e região</p>
+  <h1>Pet<br>sitter</h1>
+  <p class="by"><small>com a</small>Ana Júlia</p>
+  <p class="lead">Visitas e passeios com muito carinho, quando você viaja ou quando falta tempo.</p>
+  <div class="ctas"><a class="btn btn-plum" href="#agendar">Quero agendar</a><a class="btn btn-cream" href="#valores">Ver valores</a></div>
+ </div>
+ <div class="stage" aria-hidden="true">
+  <div class="disc"></div>
+  <img class="casal" src="assets/casal.webp" width="1089" height="1100" alt="">
+  <span class="stamp s1">Passeios</span><span class="stamp s2">Visitas</span><span class="stamp s3">Cães, gatos e outros pets</span>
+ </div>
+</div>
+</section>
+
+<div class="marq" aria-hidden="true">
+<style>
+.marq{background:var(--plum);color:var(--cream);overflow:hidden;white-space:nowrap;padding:14px 0;font-weight:800;font-size:22px;letter-spacing:.06em;text-transform:uppercase}
+.marq div{display:inline-flex;gap:28px;animation:slide 32s linear infinite;padding-right:28px}
+.marq span{display:inline-flex;align-items:center;gap:28px}
+.marq .paw{color:var(--butter);width:26px;height:26px}
+@keyframes slide{to{transform:translateX(-50%)}}
+</style>
+<div>
+ <span>passeios<svg class="paw"><use href="#paw"/></svg></span><span>visitas<svg class="paw"><use href="#paw"/></svg></span><span>cachorros<svg class="paw"><use href="#paw"/></svg></span><span>gatos<svg class="paw"><use href="#paw"/></svg></span><span>carinho<svg class="paw"><use href="#paw"/></svg></span><span>atenção<svg class="paw"><use href="#paw"/></svg></span><span>higiene<svg class="paw"><use href="#paw"/></svg></span><span>brincadeira<svg class="paw"><use href="#paw"/></svg></span>
+ <span>passeios<svg class="paw"><use href="#paw"/></svg></span><span>visitas<svg class="paw"><use href="#paw"/></svg></span><span>cachorros<svg class="paw"><use href="#paw"/></svg></span><span>gatos<svg class="paw"><use href="#paw"/></svg></span><span>carinho<svg class="paw"><use href="#paw"/></svg></span><span>atenção<svg class="paw"><use href="#paw"/></svg></span><span>higiene<svg class="paw"><use href="#paw"/></svg></span><span>brincadeira<svg class="paw"><use href="#paw"/></svg></span>
+</div>
+</div>
+
+<section id="servicos" class="serv">
+<style>
+.serv{padding:clamp(48px,8vw,96px) 0}
+.serv .kick,.care .kick,.val .kick,.about .kick,.book .kick{font:400 clamp(24px,3.4vw,36px)/1.1 var(--script);color:var(--plum);margin:0 0 6px}
+h2{margin:0;font-weight:800;font-size:clamp(38px,6.4vw,76px);line-height:.95;letter-spacing:-.035em;text-wrap:balance;color:var(--plum)}
+.arches{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px;align-items:stretch}
+.arch{position:relative;border-radius:999px 999px 26px 26px;padding:64px 26px 0;display:flex;flex-direction:column;align-items:center;text-align:center;overflow:hidden;min-height:520px;color:var(--ink)}
+.arch::after{content:"";position:absolute;inset:12px;border:2px dashed rgba(47,21,48,.35);border-radius:999px 999px 16px 16px;pointer-events:none}
+.arch h3{margin:0;font-weight:800;font-size:34px;letter-spacing:-.02em}
+.arch p{margin:10px 0 0;max-width:24em;font-weight:500}
+.arch .price{margin-top:14px;font:400 26px/1 var(--hand);background:var(--paper);padding:.35em .8em;border-radius:12px;transform:rotate(-2deg)}
+.arch .price b{font-size:1.4em;color:var(--plum)}
+.arch img{margin-top:auto;max-height:250px;width:auto;object-fit:contain}
+.arch.a1{background:var(--sky)}.arch.a2{background:var(--lime)}.arch.a3{background:var(--lilac)}
+.arch.a3 img{max-height:300px;margin-right:-90px;align-self:flex-end}
+.serv .note{margin:34px 0 0;text-align:center;font:400 28px/1.2 var(--hand);color:var(--plum)}
+@media(max-width:900px){.arches{grid-template-columns:1fr;max-width:420px;margin-inline:auto}.arch{min-height:470px}}
+</style>
+<div class="wrap">
+ <p class="kick">viajando ou sem tempo</p>
+ <h2>Seu pet em boas mãos</h2>
+ <div class="arches">
+  <article class="arch a1"><h3>Visitas</h3><p>Eu vou até a casa do seu pet.</p><div class="price">a partir de <b>R$ 30</b></div><img src="assets/salsicha2.webp" width="569" height="1100" alt="Cachorro salsicha marrom olhando para cima"></article>
+  <article class="arch a2"><h3>Passeios</h3><p>No ritmo do seu cachorro. Sem tempo? Eu passeio por você.</p><div class="price">a partir de <b>R$ 30</b></div><img src="assets/salsicha1.webp" width="431" height="570" alt="Cachorro salsicha de olhos grandes"></article>
+  <article class="arch a3"><h3>Passeio + visita</h3><p>30 min de passeio + 30 min de visita.</p><div class="price">tudo por <b>R$ 55</b></div><img src="assets/filhote.webp" width="718" height="854" alt="Filhote caramelo de cabeça para baixo"></article>
+ </div>
+ <p class="note">Cachorros, gatos e outros pets.</p>
+</div>
+</section>
+
+<section id="passeios" class="walk paper">
+<style>
+.walk{background:#F8CDEF;overflow:clip;padding-top:clamp(40px,6vw,72px)}
+.walk::after{content:"";position:absolute;left:0;right:0;bottom:0;height:clamp(46px,6vw,66px);background:#A9ABE9;z-index:0}
+.walk .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(16px,4vw,48px);align-items:end}
+.walk .pic{width:100%;max-width:640px;margin-bottom:clamp(12px,2vw,20px);animation:rise .9s cubic-bezier(.2,1.3,.4,1) both}
+.walk .txt{align-self:center;padding-bottom:clamp(64px,8vw,96px)}
+.walk .kick{font:400 clamp(24px,3.4vw,36px)/1.1 var(--script);color:var(--plum);margin:0 0 6px}
+.walk .why{margin:12px 0 0;font-size:19px;font-weight:600;max-width:20em}
+.walk .prices{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 24px}
+.walk .prices .stamp{font-weight:600;line-height:1.2}
+.walk .prices b{display:block;font-size:26px;color:var(--plum);font-weight:800}
+@media(max-width:860px){.walk .wrap{grid-template-columns:1fr}.walk .txt{padding-bottom:6px}.walk .pic{max-width:520px;margin-inline:auto}}
+</style>
+<div class="wrap">
+ <img class="pic" src="assets/passeio.webp" width="1066" height="1100" alt="Ilustração de uma moça passeando com vários cachorros felizes">
+ <div class="txt">
+  <p class="kick">passeio com a Ana</p>
+  <h2>Bora passear?</h2>
+  <p class="why">Sem tempo? Não precisa nem viajar: eu passeio com o seu cachorro.</p>
+  <div class="prices"><div class="stamp">1 por dia<b>R$ 30</b></div><div class="stamp">2 por dia<b>R$ 50</b></div><div class="stamp">3 por dia<b>R$ 65</b></div></div>
+  <a class="btn btn-plum" href="#agendar">Quero um passeio</a>
+ </div>
+</div>
+</section>
+
+<section id="cuidados" class="care">
+<style>
+.care{overflow:clip;padding:clamp(40px,6vw,72px) 0 clamp(48px,8vw,96px);background:repeating-linear-gradient(90deg,var(--lilac) 0 34px,#F6EDB4 34px 68px)}
+.care .box{position:relative;margin-top:calc(clamp(130px,19vw,200px)*1.72 - 40px)}
+.care .gato{position:absolute;z-index:0;right:clamp(16px,8%,90px);bottom:calc(100% - 28px);width:clamp(130px,19vw,200px);transform:rotate(4deg)}
+.care .card{position:relative;z-index:1;padding:clamp(28px,5vw,56px)}
+.care .lede{max-width:36em;margin:14px 0 0;font-weight:500}
+.care ul{list-style:none;margin:26px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:22px 36px}
+.care li{display:grid;grid-template-columns:34px 1fr;gap:12px}
+.care li .paw{width:30px;height:30px;color:var(--plum);margin-top:2px}
+.care li h3{margin:0;font-size:21px;font-weight:800;letter-spacing:-.01em}
+.care li p{margin:2px 0 0}
+.care .hand{margin:30px 0 0;font:400 28px/1.15 var(--hand);color:var(--plum);transform:rotate(-1.5deg)}
+@media(max-width:700px){.care ul{grid-template-columns:1fr}}
+</style>
+<div class="wrap">
+ <div class="box">
+  <img class="gato" src="assets/gato.webp" width="641" height="1100" alt="Gato cinza curioso espiando">
+  <div class="card stamp">
+   <p class="kick">em cada visita</p>
+   <h2>Cuidado de cabo a rabo</h2>
+   <ul>
+    <li><svg class="paw"><use href="#paw"/></svg><div><h3>Higiene</h3><p>Caixinha e cantinho do xixi limpinhos.</p></div></li>
+    <li><svg class="paw"><use href="#paw"/></svg><div><h3>Comida e água</h3><p>Ração na medida, água fresca.</p></div></li>
+    <li><svg class="paw"><use href="#paw"/></svg><div><h3>Carinho e brincadeira</h3><p>Colo, afago e a brincadeira favorita.</p></div></li>
+    <li><svg class="paw"><use href="#paw"/></svg><div><h3>Cuidados especiais</h3><p>Remédio, manias, restrições.</p></div></li>
+    <li><svg class="paw"><use href="#paw"/></svg><div><h3>Fotos e novidades</h3><p>Te mando fotos e conto como seu pet está.</p></div></li>
+    <li><svg class="paw"><use href="#paw"/></svg><div><h3>E o que mais precisar</h3><p>Me avisa que a gente combina.</p></div></li>
+   </ul>
+  </div>
+ </div>
+</div>
+</section>
+
+<section id="valores" class="val paper">
+<style>
+.val{background:var(--sky);padding:clamp(48px,8vw,96px) 0 clamp(120px,13vw,150px);overflow:clip;color:var(--cocoa)}
+.val h2{color:var(--cocoa)}.val .kick{color:var(--plum)}
+.val .fil{position:absolute;right:0;top:0;width:clamp(120px,18vw,230px);z-index:1;pointer-events:none}
+.val .dach2{position:absolute;left:clamp(16px,6vw,90px);bottom:-34px;width:clamp(110px,15vw,170px);z-index:1;pointer-events:none;transform:rotate(-4deg)}
+.tickets{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:38px}
+.ticket dt small{display:block;font-weight:500;font-size:14px;line-height:1.3}
+.ticket{padding:28px 26px 30px}
+.ticket h3{margin:0 0 4px;font-size:30px;font-weight:800;letter-spacing:-.02em;color:var(--plum)}
+.ticket p.sub{margin:0 0 16px;font-weight:500}
+.ticket dl{margin:0}
+.ticket .row{display:flex;align-items:center;gap:8px;padding:9px 0}
+.ticket .row+.row{border-top:2px dotted rgba(90,47,31,.35)}
+.ticket dt{font-weight:600;font-size:19px}
+.ticket dd{margin:0 0 0 auto;font-weight:800;font-size:28px;font-variant-numeric:tabular-nums;color:var(--plum)}
+.ticket.combo{background:var(--butter);color:var(--ink)}
+.ticket.combo dt{color:var(--ink)}
+.ticket.combo dt small{color:var(--ink);opacity:1;font-weight:600}
+.ticket.combo dd{color:var(--plum)}
+.rules{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+.rules .stamp{background:var(--cream);font-weight:500}
+.rules b{display:block;font:400 26px/1.1 var(--hand);color:var(--plum);margin-bottom:4px}
+@media(max-width:900px){.tickets,.rules{grid-template-columns:1fr;max-width:460px;margin-inline:auto}.val .wrap>h2{max-width:60%}}
+</style>
+<img class="dach2" src="assets/salsicha1.webp" width="422" height="564" alt="">
+<img class="fil" src="assets/filhote.webp" width="718" height="854" alt="">
+<div class="wrap">
+ <p class="kick">simples e claros</p>
+ <h2>Valores</h2>
+ <div class="tickets">
+  <div class="ticket stamp"><h3>Visita ou passeio</h3><p class="sub">Por pet, por dia</p><dl>
+   <div class="row"><dt>1 vez<small>30 min</small></dt><dd>R$ 30</dd></div>
+   <div class="row"><dt>2 vezes<small>20 min cada</small></dt><dd>R$ 50</dd></div>
+   <div class="row"><dt>3 vezes<small>15 min cada</small></dt><dd>R$ 65</dd></div>
+   <div class="row"><dt>4 vezes<small>15 min cada</small></dt><dd>R$ 80</dd></div></dl></div>
+  <div class="ticket stamp combo"><h3>Passeio + visita</h3><p class="sub">Por pet, por dia</p><dl>
+   <div class="row"><dt>2 vezes<small>1 passeio + 1 visita, 30 min cada</small></dt><dd>R$ 55</dd></div>
+   <div class="row"><dt>3 vezes<small>1 passeio de 30 + 2 visitas de 15</small></dt><dd>R$ 70</dd></div>
+   <div class="row"><dt>4 vezes<small>2 passeios + 2 visitas</small></dt><dd>R$ 85</dd></div></dl></div>
+ </div>
+ <div class="rules">
+  <div class="stamp"><b>Valor por pet</b>Preço por pet, por dia. 2 pets = o dobro, mas dá pra conversar.</div>
+  <div class="stamp"><b>No condomínio</b>Condomínio Mont Serrat: deslocamento grátis.</div>
+  <div class="stamp"><b>Fora do condomínio</b>Salto e proximidades: taxa de deslocamento combinada no WhatsApp.</div>
+ </div>
+</div>
+</section>
+
+<section id="sobre" class="about">
+<style>
+.about{padding:clamp(48px,8vw,96px) 0;overflow:clip}
+.about .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(28px,6vw,72px);align-items:center}
+.photos{position:relative;max-width:420px;margin-inline:auto;width:100%;padding-bottom:70px}
+.photos .a1{border-radius:999px 999px 24px 24px;aspect-ratio:3/4;object-fit:cover;width:100%;border:6px solid var(--lilac)}
+.photos .pol{position:absolute;right:0;bottom:0;width:56%;background:var(--paper);padding:8px 8px 30px;transform:rotate(5deg);box-shadow:0 6px 18px rgba(47,21,48,.25)}
+.photos .pol img{aspect-ratio:1/1;object-fit:cover;object-position:50% 40%;width:100%}
+.photos .pol span{position:absolute;left:0;right:0;bottom:3px;text-align:center;font:400 22px/1 var(--hand);color:var(--plum)}
+.about p{margin:14px 0 0;max-width:36em}
+.about blockquote{margin:22px 0 0;font:400 clamp(26px,3.2vw,34px)/1.2 var(--script);color:var(--plum);max-width:19em}
+.hours{display:inline-block;margin-top:22px;font:400 26px/1 var(--hand);background:var(--plum);color:var(--cream);padding:.4em .9em;border-radius:999px;transform:rotate(-1.5deg)}
+.big{display:flex;gap:16px;align-items:center;margin-top:20px;background:var(--plum);color:var(--cream);padding:18px 22px;border-radius:28px 28px 28px 6px;font-size:16px;line-height:1.4;transform:rotate(-1deg)}
+.big .n{font:800 clamp(52px,9vw,76px)/.9 var(--display,inherit);color:var(--butter);letter-spacing:-.04em;flex:none}
+.big b{display:block;font-size:20px;line-height:1.15;margin-bottom:4px;color:#fff}
+.skills{list-style:none;padding:0;margin:14px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.skills li{background:var(--paper);border:2px solid var(--plum);border-radius:999px;padding:6px 14px;font-weight:700;font-size:14px}
+.certs{display:grid;gap:14px;margin-top:20px;grid-template-columns:1fr 1fr}
+.cert .btn{justify-self:start;margin-top:10px}
+.cert{display:grid;gap:4px;font-size:15px;line-height:1.35;padding:18px 20px 20px!important;background:var(--sky)}
+.cert:nth-child(2){background:var(--lime)}
+.cert small{font:400 22px/1 var(--hand);color:var(--plum)}
+.cert b{font-size:19px;line-height:1.2;letter-spacing:-.01em}
+.cert .h{margin-top:8px;font-weight:800;color:var(--plum)}
+.facts{display:grid;gap:14px;margin-top:14px;grid-template-columns:1fr 1fr}
+.facts .stamp{background:var(--paper);font-size:15px;line-height:1.35}
+.facts small{display:block;font:400 21px/1 var(--hand);color:var(--plum);margin-bottom:4px}
+.certbox{border:0;padding:0;background:transparent;width:min(94vw,1000px);max-width:none;overflow:visible}
+.certbox::backdrop{background:rgba(47,21,48,.8)}
+.certbox figure{margin:0;position:relative;background:var(--paper);padding:14px;border-radius:18px}
+.certbox img{width:100%;max-height:76vh;object-fit:contain;border-radius:8px;background:#fff}
+.certbox figcaption{margin-top:10px;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;font-weight:700;font-size:15px}
+.certbox figcaption a{color:var(--plum)}
+.certbox .x{position:absolute;top:-16px;right:-8px;width:46px;height:46px;border-radius:50%;border:2.5px solid var(--plum);background:var(--cream);color:var(--plum);font:800 22px/1 var(--display);cursor:pointer}
+@media(max-width:860px){.about .wrap{grid-template-columns:1fr}}
+@media(max-width:520px){.certs,.facts{grid-template-columns:1fr}}
+</style>
+<div class="wrap">
+ <div class="photos">
+  <img class="a1" src="assets/ana1.webp" width="750" height="1000" alt="Ana Júlia sorrindo com um cachorro branco no colo">
+  <div class="pol"><img src="assets/ana2.webp" width="1000" height="750" alt="Ana Júlia sorrindo em uma selfie"><span>Ana Júlia</span></div>
+ </div>
+ <div>
+  <p class="kick">prazer, eu sou a</p>
+  <h2>Ana Júlia</h2>
+  <p>Sou apaixonada por animais e, em 2027, começo a faculdade de Medicina Veterinária. Mas não esperei a faculdade para cuidar de bicho: já tenho experiência de verdade no mercado, principalmente na área veterinária.</p>
+  <blockquote>Amo animais e já vivi a rotina de um hospital veterinário.</blockquote>
+  <div class="big">
+   <span class="n">+400</span>
+   <div><b>horas dentro de um hospital veterinário</b>cuidando de animais de verdade. Toda essa vivência vai junto em cada visita e em cada passeio, e é o que faz o meu pet sitter ser diferente.</div>
+  </div>
+  <ul class="skills" aria-label="Diferenciais">
+   <li>Apaixonada por animais</li>
+   <li>Medicina Veterinária em 2027</li>
+   <li>Experiência em hospital veterinário</li>
+   <li>Cursos na área veterinária</li>
+  </ul>
+  <div class="certs">
+   <div class="stamp cert"><small>certificado</small><b>Curso teórico e prático de Auxiliar de Veterinário</b>Ariza Hospital Veterinário, Itu<br>dezembro de 2023<span class="h">200 horas</span><a class="btn btn-plum btn-sm" href="assets/cert1.webp" target="_blank" rel="noopener" data-cert data-title="Curso teórico e prático de Auxiliar de Veterinário · Ariza Hospital Veterinário">Ver certificado</a></div>
+   <div class="stamp cert"><small>certificado</small><b>Curso de Interpretação de Laudos</b>Ariza Hospital Veterinário, Itu<br>novembro de 2023<span class="h">200 horas</span><a class="btn btn-plum btn-sm" href="assets/cert2.webp" target="_blank" rel="noopener" data-cert data-title="Curso de Interpretação de Laudos · Ariza Hospital Veterinário">Ver certificado</a></div>
+  </div>
+ </div>
+</div>
+</section>
+
+<dialog class="certbox" id="certdlg" aria-label="Certificado">
+ <figure>
+  <button type="button" class="x" id="cert-x" aria-label="Fechar">✕</button>
+  <img id="cert-img" src="" alt="">
+  <figcaption><span id="cert-cap"></span><a id="cert-open" href="#" target="_blank" rel="noopener">Abrir em nova aba</a></figcaption>
+ </figure>
+</dialog>
+
+<section id="agendar" class="book paper">
+<style>
+.book{background:var(--lilac);padding:clamp(48px,8vw,96px) 0 clamp(56px,8vw,100px);overflow:clip}
+.book h2{color:var(--cream);filter:drop-shadow(0 4px 0 rgba(110,30,110,.35))}
+.book .kick{color:var(--plum)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px;max-width:900px}
+.steps .stamp{display:grid;grid-template-columns:40px 1fr;gap:10px;align-items:start;font-size:15px;line-height:1.35}
+.steps .n{font:400 40px/1 var(--hand);color:var(--plum)}
+.steps b{display:block;font-size:17px}
+.intro{display:flex;justify-content:flex-end;max-width:860px;margin-top:8px}
+.intro .sit{width:min(100%,360px)}
+.intro .steps{grid-template-columns:1fr;margin:0;max-width:none;align-self:center}
+.sit{width:100%;margin-bottom:-8px;position:relative;z-index:0}
+.dog{position:relative;max-width:860px}
+@media(max-width:760px){.intro .sit{width:72%}}
+.dog .stand{position:absolute;right:6%;bottom:calc(100% - 6px);width:100px;z-index:0}
+form{position:relative;z-index:1;padding:clamp(24px,4vw,44px)}
+fieldset{border:0;margin:0 0 30px;padding:0;min-width:0}
+legend{padding:0;margin-bottom:14px;font:400 30px/1 var(--script);color:var(--plum)}
+.fld{display:grid;gap:6px;margin-top:14px}
+.fld>label,.lab{font-weight:700;font-size:15px}
+.fld small,.hint{font-weight:400;opacity:.8;font-size:14px}
+input[type=text],input[type=date],select,textarea{font:500 16px/1.3 var(--display);color:var(--ink);background:#fff;border:2px solid #C9B2E6;border-radius:14px;padding:.75em .9em;width:100%;min-width:0}
+input:focus,select:focus,textarea:focus{border-color:var(--plum);outline:3px solid rgba(138,27,110,.25)}
+textarea{min-height:110px;resize:vertical}
+[aria-invalid=true]{border-color:#B3261E!important}
+.err{color:#B3261E;font-weight:600;font-size:14px;margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{position:relative}
+.chip input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer;width:100%;height:100%}
+.chip span{display:block;padding:.6em 1.1em;border:2px solid var(--plum);border-radius:999px;font-weight:600;background:#fff;color:var(--plum);line-height:1.25}
+.chip input:checked+span{background:var(--plum);color:var(--cream)}
+.chip input:focus-visible+span{outline:3px solid var(--ink);outline-offset:2px}
+.chip span small{display:block;font-weight:500;font-size:12px;opacity:.85}
+.plan{margin:2px 0 0;font-weight:700;color:var(--plum)}
+.chip.wide span{border-radius:16px}
+.chip.wide small{display:block;font-weight:500;opacity:.85}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cal{background:#F6EEFF;border-radius:18px;padding:14px;max-width:400px}
+.cal-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
+.cal-head strong{font-size:18px}
+.cal-head button{width:40px;height:40px;border-radius:50%;border:2px solid var(--plum);background:#fff;color:var(--plum);font:800 22px/1 var(--display);cursor:pointer}
+.cal-head button:disabled{opacity:.3;cursor:default}
+.cal-wd,.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.cal-wd span{text-align:center;font-weight:700;font-size:13px;color:var(--plum)}
+.cal-grid button{aspect-ratio:1;border:2px solid transparent;border-radius:12px;background:#fff;font:600 16px/1 var(--display);color:var(--ink);cursor:pointer;padding:0}
+.cal-grid button:hover:not(:disabled){border-color:var(--plum)}
+.cal-grid button[aria-pressed=true]{background:var(--plum);color:var(--cream)}
+.cal-grid button:disabled{opacity:.28;cursor:default;background:transparent}
+.cal-grid button.hoje{border-style:dashed;border-color:var(--plum)}
+.calsum{margin:4px 0 0;font-weight:600;color:var(--plum)}
+.linkbtn{justify-self:start;background:none;border:0;padding:0;font:600 14px var(--display);color:var(--plum);text-decoration:underline;cursor:pointer}
+.step{display:inline-flex;align-items:center;gap:14px}
+.step button{width:44px;height:44px;border-radius:50%;border:2px solid var(--plum);background:#fff;color:var(--plum);font:800 24px/1 var(--display);cursor:pointer}
+.step button:hover{background:var(--plum);color:var(--cream)}
+.step output{min-width:2ch;text-align:center;font-weight:800;font-size:26px}
+.petcard{background:#F6EEFF;border-radius:16px;padding:16px;margin-top:14px;display:grid;gap:12px}
+.petcard h4{margin:0;font:400 24px/1 var(--hand);color:var(--plum)}
+.petcard .two{margin:0}
+.quote{background:var(--butter);padding:24px 26px;margin-top:6px}
+.quote .tot{font-weight:800;font-size:clamp(46px,8vw,64px);line-height:1;letter-spacing:-.03em;color:var(--plum);font-variant-numeric:tabular-nums}
+.quote .lab{display:block;font:400 26px/1 var(--hand);color:var(--plum)}
+.quote p{margin:8px 0 0;font-size:15px}
+.errsum{background:#FDE8E6;border:2px solid #B3261E;border-radius:14px;padding:12px 16px;margin:18px 0 0;color:#7A1510;font-weight:600}
+.errsum ul{margin:6px 0 0;padding-left:20px;font-weight:500}
+.send{margin-top:22px;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.send .btn{font-size:19px;padding:.95em 1.8em}
+.send small{max-width:26em;font-size:14px}
+.sent{margin-top:26px;background:var(--lime);padding:24px 26px}
+.sent h3{margin:0;font:400 32px/1.1 var(--script);color:var(--plum)}
+.sent pre{white-space:pre-wrap;font:500 14.5px/1.5 var(--display);background:#fff;border-radius:12px;padding:14px;margin:14px 0;max-height:260px;overflow:auto}
+.sent .acts{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+@media(max-width:760px){.steps{grid-template-columns:1fr}.two{grid-template-columns:1fr}}
+</style>
+<div class="wrap">
+ <p class="kick">pré-cadastro em 2 minutos</p>
+ <h2>Vamos marcar?</h2>
+ <div class="intro">
+  <img class="sit" src="assets/gatinhos.webp" width="1100" height="1056" alt="Ilustração de uma moça sentada fazendo carinho em gatinhos">
+ </div>
+ <div class="dog">
+  <form id="form" class="stamp" novalidate autocomplete="off">
+   <fieldset>
+    <legend>Sobre você</legend>
+    <div class="fld"><label for="owner">Seu nome</label><input type="text" id="owner" autocomplete="name" placeholder="Como posso te chamar?"><p class="err" id="err-owner" hidden></p></div>
+    <div class="fld" role="radiogroup" aria-labelledby="lab-place"><span class="lab" id="lab-place">Onde o pet vai ser atendido?</span>
+     <div class="chips">
+      <label class="chip wide"><input type="radio" name="place" id="place-cond" value="condominio"><span>No Condomínio Mont Serrat<small>deslocamento grátis</small></span></label>
+      <label class="chip wide"><input type="radio" name="place" id="place-fora" value="fora"><span>Outro lugar em Salto<small>taxa combinada no WhatsApp</small></span></label>
+     </div><p class="err" id="err-place" hidden></p></div>
+    <div class="fld"><label for="address">Endereço <small>(casa, bloco ou bairro)</small></label><input type="text" id="address" autocomplete="street-address" placeholder="Ex.: Casa 12, Rua das Flores"><p class="err" id="err-address" hidden></p></div>
+   </fieldset>
+
+   <fieldset>
+    <legend>Seus pets</legend>
+    <div class="fld"><span class="lab" id="lab-count">Quantos pets?</span>
+     <div class="step" role="group" aria-labelledby="lab-count"><button type="button" id="pets-minus" aria-label="Menos um pet">−</button><output id="pets-count" aria-live="polite">1</output><button type="button" id="pets-plus" aria-label="Mais um pet">+</button></div></div>
+    <div id="pets"></div>
+   </fieldset>
+
+   <fieldset>
+    <legend>O atendimento</legend>
+    <div class="fld" role="radiogroup" aria-labelledby="lab-svc"><span class="lab" id="lab-svc">O que você precisa?</span>
+     <div class="chips">
+      <label class="chip"><input type="radio" name="service" id="svc-visita" value="visita"><span>Visita</span></label>
+      <label class="chip"><input type="radio" name="service" id="svc-passeio" value="passeio"><span>Passeio</span></label>
+      <label class="chip"><input type="radio" name="service" id="svc-combo" value="combo"><span>Passeio + visita</span></label>
+     </div></div>
+    <div class="fld"><span class="lab" id="lab-cal">Quais dias? <small>toque nos dias que quiser</small></span>
+     <div class="cal" role="group" aria-labelledby="lab-cal">
+      <div class="cal-head"><button type="button" id="cal-prev" aria-label="Mês anterior">‹</button><strong id="cal-title"></strong><button type="button" id="cal-next" aria-label="Próximo mês">›</button></div>
+      <div class="cal-wd" aria-hidden="true"><span>D</span><span>S</span><span>T</span><span>Q</span><span>Q</span><span>S</span><span>S</span></div>
+      <div class="cal-grid" id="cal-grid"></div>
+     </div>
+     <p class="calsum" id="calsum" aria-live="polite"></p><button type="button" class="linkbtn" id="cal-clear" hidden>Limpar dias</button><p class="err" id="err-days" hidden></p></div>
+    <div class="fld" role="radiogroup" aria-labelledby="lab-pd"><span class="lab" id="lab-pd">Quantas vezes por dia?</span><div class="chips" id="perday"></div><p class="plan" id="plan" aria-live="polite"></p></div>
+    <div class="fld"><label for="time">Horário preferido</label><select id="time"><option value="a combinar">A combinar</option><option value="manhã">Manhã</option><option value="tarde">Tarde</option><option value="noite">Noite</option></select></div>
+   </fieldset>
+
+   <fieldset>
+    <legend>Cuidados especiais</legend>
+    <div class="fld"><label for="notes">Observações</label><textarea id="notes" placeholder="Ex.: dar remédio às 8h, brincar de bolinha, não encostar na barriga, tem medo de barulho..."></textarea></div>
+   </fieldset>
+
+   <div class="quote stamp" aria-live="polite"><span class="lab">orçamento estimado</span><div class="tot" id="tot">R$ 30,00</div><p id="brk"></p><p id="loc"></p><p>Valor aberto a conversa. Confirmo tudo no WhatsApp.</p></div>
+
+   <div class="errsum" id="errsum" role="alert" hidden></div>
+   <div class="send"><a class="btn btn-plum" id="enviar" href="#" target="_blank" rel="noopener noreferrer">Enviar formulário</a><small>Abre o WhatsApp com a mensagem pronta.</small></div>
+
+   <div class="sent stamp" id="sent" hidden tabindex="-1">
+    <h3>Pronto, falta só enviar!</h3>
+    <p>Não abriu? Toque no botão ou copie e mande para <b>(11) 98230-6585</b>.</p>
+    <pre id="sent-msg"></pre>
+    <div class="acts"><a class="btn btn-plum btn-sm" id="sent-link" href="#" target="_blank" rel="noopener noreferrer">Abrir WhatsApp</a><button type="button" class="btn btn-cream btn-sm" id="copy">Copiar mensagem</button><span id="copied" aria-live="polite"></span></div>
+   </div>
+  </form>
+ </div>
+</div>
+</section>
+</main>
+
+<footer class="foot">
+<style>
+.foot{background:var(--plum);color:var(--cream);padding:clamp(40px,6vw,64px) 0}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
+.foot .big{font:400 clamp(30px,4.6vw,48px)/1.1 var(--script);color:var(--butter);margin:0;max-width:14em}
+.foot p{margin:6px 0 0}
+.foot a:not(.btn){color:var(--cream)}
+</style>
+<div class="wrap">
+ <div><p class="big">Obrigada por confiar o seu pet a mim.</p><p><b>Ana Júlia · Pet sitter</b><br>Condomínio Mont Serrat, Salto, SP<br>WhatsApp (11) 98230-6585</p></div>
+ <a class="btn btn-cream" id="wa-direct" href="#" target="_blank" rel="noopener noreferrer">Prefiro chamar direto</a>
+</div>
+</footer>
+
+<script>
+const WHATSAPP_NUMBER = "5511982306585";
+/* Preços por pet, por dia. p = valor em reais, t = descrição, c = rótulo curto no botão. */
+const PLANS = {
+ visita:{1:{p:30,t:"1 visita de 30 min",c:"30 min"},2:{p:50,t:"2 visitas de 20 min cada",c:"20 min cada"},3:{p:65,t:"3 visitas de 15 min cada",c:"15 min cada"},4:{p:80,t:"4 visitas de 15 min cada",c:"15 min cada"}},
+ passeio:{1:{p:30,t:"1 passeio de 30 min",c:"30 min"},2:{p:50,t:"2 passeios de 20 min cada",c:"20 min cada"},3:{p:65,t:"3 passeios de 15 min cada",c:"15 min cada"},4:{p:80,t:"4 passeios de 15 min cada",c:"15 min cada"}},
+ combo:{2:{p:55,t:"1 passeio de 30 min + 1 visita de 30 min",c:"passeio + visita"},3:{p:70,t:"1 passeio de 30 min + 2 visitas de 15 min",c:"1 passeio + 2 visitas"},4:{p:85,t:"2 passeios + 2 visitas",c:"2 passeios + 2 visitas"}}
+};
+const SVC = {visita:"Visita", passeio:"Passeio", combo:"Passeio + visita"};
+const WD = ["dom","seg","ter","qua","qui","sex","sáb"];
+const BRL = n => n.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pad = n => String(n).padStart(2,"0");
+const now = new Date(), today = now.getFullYear()+"-"+pad(now.getMonth()+1)+"-"+pad(now.getDate());
+const fresh = () => ({owner:"",place:"",address:"",pets:[{name:"",type:"cachorro",other:""}],service:"visita",perDay:1,days:[],month:today.slice(0,7),time:"a combinar",notes:""});
+let state = fresh();
+const wa = text => "https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(text);
+const fmt = d => d.slice(8)+"/"+d.slice(5,7);
+const wday = d => WD[new Date(+d.slice(0,4),+d.slice(5,7)-1,+d.slice(8)).getDay()];
+
+function plan(){ return PLANS[state.service][state.perDay]; }
+function unit(){ return plan().p; }
+function total(){ return unit()*state.pets.length*Math.max(1,state.days.length); }
+const typeLabel = p => p.type==="outro" ? (p.other||"outro pet") : p.type;
+
+function buildMessage(){
+  const pets = state.pets.map((p,i)=>(i+1)+") "+(p.name||"—")+" ("+typeLabel(p)+")").join(", ");
+  const days = [...state.days].sort();
+  const lines = [
+    "Olá, Ana! Vim pelo seu portfólio e quero agendar um atendimento 🐾","",
+    "*Tutor(a):* "+(state.owner||"—"),
+    "*Pets ("+state.pets.length+"):* "+pets,
+    "*Serviço:* "+SVC[state.service]+" · "+plan().t+" por dia",
+    "*Dias ("+days.length+"):* "+(days.length?days.map(d=>fmt(d)+" ("+wday(d)+")").join(", "):"a combinar"),
+    "*Horário preferido:* "+state.time,
+    "*Local:* "+(state.place==="condominio"?"Condomínio Mont Serrat (deslocamento grátis)":"Outro lugar em Salto (taxa de deslocamento a combinar)")+(state.address?" · "+state.address:"")
+  ];
+  if(state.notes.trim()) lines.push("*Cuidados especiais:* "+state.notes.trim());
+  lines.push("*Orçamento estimado:* "+BRL(total())+" (sem taxa de deslocamento)","","Podemos combinar? 💜");
+  return lines.join("\n");
+}
+
+function renderPets(){
+  $("pets-count").textContent = state.pets.length;
+  $("pets").innerHTML = state.pets.map((p,i)=>`
+   <div class="petcard"><h4>Pet ${i+1}</h4>
+    <div class="two">
+     <div class="fld" style="margin:0"><label for="pet-name-${i}">Nome</label><input type="text" id="pet-name-${i}" data-pet="${i}" data-k="name" value="${esc(p.name)}" placeholder="Nome do pet"><p class="err" id="err-pet-${i}" hidden></p></div>
+     <div class="fld" style="margin:0"><label for="pet-type-${i}">Tipo</label><select id="pet-type-${i}" data-pet="${i}" data-k="type"><option value="cachorro"${p.type==="cachorro"?" selected":""}>Cachorro</option><option value="gato"${p.type==="gato"?" selected":""}>Gato</option><option value="outro"${p.type==="outro"?" selected":""}>Outro pet</option></select></div>
+    </div>
+    <div class="fld" style="margin:0" ${p.type==="outro"?"":"hidden"} id="pet-other-wrap-${i}"><label for="pet-other-${i}">Qual pet?</label><input type="text" id="pet-other-${i}" data-pet="${i}" data-k="other" value="${esc(p.other)}" placeholder="Ex.: coelho, pássaro"></div>
+   </div>`).join("");
+}
+function renderPerDay(){
+  const opts = Object.keys(PLANS[state.service]).map(Number);
+  if(!opts.includes(state.perDay)) state.perDay = opts[0];
+  $("perday").innerHTML = opts.map(n=>`<label class="chip"><input type="radio" name="perday" id="pd-${n}" value="${n}"${state.perDay===n?" checked":""}><span>${n===1?"1 vez":n+" vezes"}<small>${PLANS[state.service][n].c}</small></span></label>`).join("");
+  $("plan").textContent = plan().t+" por dia";
+}
+function renderCal(){
+  const [y,m] = state.month.split("-").map(Number);
+  {const t=new Date(y,m-1,1).toLocaleDateString("pt-BR",{month:"long",year:"numeric"}).replace(" de "," ");$("cal-title").textContent=t[0].toUpperCase()+t.slice(1);}
+  $("cal-prev").disabled = state.month<=today.slice(0,7);
+  const first = new Date(y,m-1,1).getDay(), count = new Date(y,m,0).getDate();
+  let h = "<span></span>".repeat(first);
+  for(let d=1; d<=count; d++){
+    const iso = y+"-"+pad(m)+"-"+pad(d), past = iso<today, on = state.days.includes(iso);
+    h += `<button type="button" data-day="${iso}" aria-pressed="${on}"${past?" disabled":""}${iso===today?' class="hoje"':""} aria-label="${d} de ${new Date(y,m-1,1).toLocaleDateString("pt-BR",{month:"long"})}">${d}</button>`;
+  }
+  $("cal-grid").innerHTML = h;
+  const n = state.days.length;
+  $("calsum").textContent = n ? n+(n>1?" dias escolhidos: ":" dia escolhido: ")+[...state.days].sort().map(fmt).join(", ") : "";
+  $("cal-clear").hidden = !n;
+}
+function renderQuote(){
+  const u=unit(), n=state.pets.length, d=state.days.length;
+  $("tot").textContent = BRL(total());
+  $("plan").textContent = plan().t+" por dia";
+  $("brk").textContent = BRL(u)+" por dia × "+n+(n>1?" pets":" pet")+" × "+Math.max(1,d)+(d>1?" dias":" dia")+(d?"":" (escolha os dias no calendário)");
+  $("loc").textContent = state.place==="condominio" ? "Deslocamento no condomínio: grátis." : state.place==="fora" ? "Deslocamento fora do condomínio: combinado no WhatsApp." : "Deslocamento grátis no condomínio; fora dele, combinado no WhatsApp.";
+  $("enviar").href = wa(buildMessage());
+}
+function syncStatic(){
+  ["owner","address","time","notes"].forEach(k=>{$(k).value=state[k];});
+  $("place-cond").checked = state.place==="condominio"; $("place-fora").checked = state.place==="fora";
+  $("svc-"+state.service).checked = true;
+}
+function renderAll(){ syncStatic(); renderPets(); renderPerDay(); renderCal(); renderQuote(); }
+
+const form = $("form");
+function onChange(e){
+  const t = e.target;
+  if(t.dataset.pet!==undefined){
+    const p = state.pets[+t.dataset.pet]; p[t.dataset.k] = t.value;
+    if(t.dataset.k==="type"){ $("pet-other-wrap-"+t.dataset.pet).hidden = t.value!=="outro"; }
+  } else if(t.name==="place"){ state.place = t.value; }
+  else if(t.name==="service"){ state.service = t.value; renderPerDay(); }
+  else if(t.name==="perday"){ state.perDay = +t.value; }
+  else if(["owner","address","time","notes"].includes(t.id)){ state[t.id] = t.value; }
+  else return;
+  renderQuote();
+}
+form.addEventListener("input", onChange);
+form.addEventListener("change", onChange);
+
+function setPets(n){
+  n = Math.max(1,Math.min(6,n));
+  while(state.pets.length<n) state.pets.push({name:"",type:"cachorro",other:""});
+  state.pets.length = n;
+  renderPets(); renderQuote();
+}
+$("pets-minus").onclick = ()=>setPets(state.pets.length-1);
+$("pets-plus").onclick = ()=>setPets(state.pets.length+1);
+function shiftMonth(k){
+  const [y,m] = state.month.split("-").map(Number), d = new Date(y,m-1+k,1);
+  const nm = d.getFullYear()+"-"+pad(d.getMonth()+1);
+  if(nm<today.slice(0,7)) return;
+  state.month = nm; renderCal();
+}
+$("cal-prev").onclick = ()=>shiftMonth(-1);
+$("cal-next").onclick = ()=>shiftMonth(1);
+$("cal-grid").addEventListener("click", e=>{
+  const b = e.target.closest("button[data-day]"); if(!b||b.disabled) return;
+  const d = b.dataset.day, i = state.days.indexOf(d);
+  if(i>=0) state.days.splice(i,1); else state.days.push(d);
+  b.setAttribute("aria-pressed", i<0);
+  const n = state.days.length;
+  $("calsum").textContent = n ? n+(n>1?" dias escolhidos: ":" dia escolhido: ")+[...state.days].sort().map(fmt).join(", ") : "";
+  $("cal-clear").hidden = !n;
+  renderQuote();
+});
+$("cal-clear").onclick = ()=>{ state.days=[]; renderCal(); renderQuote(); };
+
+function validate(){
+  const errs=[];
+  if(!state.owner.trim()) errs.push({id:"owner",err:"err-owner",msg:"Escreva o seu nome."});
+  if(!state.place) errs.push({id:"place-cond",err:"err-place",msg:"Escolha onde o pet será atendido."});
+  if(!state.address.trim()) errs.push({id:"address",err:"err-address",msg:"Escreva o endereço (casa, bloco ou bairro)."});
+  state.pets.forEach((p,i)=>{ if(!p.name.trim()) errs.push({id:"pet-name-"+i,err:"err-pet-"+i,msg:"Escreva o nome do pet "+(i+1)+"."}); });
+  if(!state.days.length) errs.push({id:"cal-prev",err:"err-days",msg:"Escolha pelo menos um dia no calendário."});
+  return errs;
+}
+function showErrors(errs){
+  document.querySelectorAll(".err").forEach(e=>{e.hidden=true;e.textContent="";});
+  document.querySelectorAll("[aria-invalid]").forEach(e=>e.removeAttribute("aria-invalid"));
+  const box=$("errsum");
+  if(!errs.length){ box.hidden=true; return; }
+  errs.forEach(x=>{ const p=$(x.err); p.textContent=x.msg; p.hidden=false; if(x.id!=="cal-prev") $(x.id).setAttribute("aria-invalid","true"); });
+  box.innerHTML = "Faltam alguns dados:<ul>"+errs.map(x=>"<li>"+esc(x.msg)+"</li>").join("")+"</ul>";
+  box.hidden=false;
+  $(errs[0].id).focus();
+}
+$("enviar").addEventListener("click", e=>{
+  const errs = validate(); showErrors(errs);
+  if(errs.length){ e.preventDefault(); return; }
+  const msg = buildMessage(), link = wa(msg);
+  e.currentTarget.href = link;
+  $("sent-msg").textContent = msg; $("sent-link").href = link; $("copied").textContent = "";
+  $("sent").hidden = false;
+  setTimeout(()=>{ $("sent").scrollIntoView({block:"center"}); }, 500);
+});
+$("copy").addEventListener("click", async ()=>{
+  try{ await navigator.clipboard.writeText($("sent-msg").textContent); $("copied").textContent="Copiado!"; }
+  catch(err){ $("copied").textContent="Selecione o texto acima e copie."; }
+});
+$("wa-direct").href = wa("Olá, Ana! Vi seu portfólio de pet sitter e queria conversar 🐾");
+
+/* Certificados: abre numa janela dentro da página; sem suporte, o link abre a imagem em nova aba */
+const cdlg = $("certdlg");
+document.querySelectorAll("a[data-cert]").forEach(a=>a.addEventListener("click", e=>{
+  if(typeof cdlg.showModal!=="function") return;
+  e.preventDefault();
+  const src = a.getAttribute("href");
+  $("cert-img").src = src; $("cert-img").alt = "Certificado: "+a.dataset.title;
+  $("cert-cap").textContent = a.dataset.title; $("cert-open").href = src;
+  cdlg.showModal();
+}));
+$("cert-x").addEventListener("click", ()=>cdlg.close());
+cdlg.addEventListener("click", e=>{ if(e.target===cdlg) cdlg.close(); });
+
+function start(d){
+  state = Object.assign(fresh(), d||{});
+  if(!Array.isArray(state.pets)||!state.pets.length) state.pets = fresh().pets;
+  if(!Array.isArray(state.days)) state.days = [];
+  state.days = state.days.filter(x=>x>=today);
+  if(!PLANS[state.service]) state.service="visita";
+  state.perDay = +state.perDay||1; if(!PLANS[state.service][state.perDay]) state.perDay = +Object.keys(PLANS[state.service])[0];
+  if(!state.month||state.month<today.slice(0,7)) state.month = today.slice(0,7);
+  renderAll();
+}
+start({});
+</script>
+</body>
+</html>
